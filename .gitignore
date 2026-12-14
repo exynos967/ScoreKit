@@ -1,0 +1,14 @@
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+runs/
+local/
+models/
+*.local.json
+*.wav
+*.flac
+*.onnx
+*.pt
+*.npy
+*.npz

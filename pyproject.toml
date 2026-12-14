@@ -1,0 +1,13 @@
+[project]
+name = "scorekit-local"
+version = "0.1.0"
+description = "可复核的本地歌曲转谱与 SynthV 1 校订工具"
+requires-python = ">=3.11.5,<3.12"
+dependencies = [
+  "numpy>=1.26,<3", "scipy>=1.12,<2", "soundfile>=0.12,<1",
+  "onnxruntime>=1.17,<2", "mido>=1.3,<2", "libresvip==2.9.3",
+  "pymediainfo>=7,<8", "pypinyin>=0.51,<1"
+]
+
+[tool.uv]
+package = false

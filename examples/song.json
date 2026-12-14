@@ -1,0 +1,15 @@
+{
+  "bpm": 120,
+  "beat_origin": 0,
+  "backing": "audio/instrumental.wav",
+  "rmvpe": "models/rmvpe.onnx",
+  "voices": [
+    {
+      "name": "主唱",
+      "audio": "audio/lead.wav",
+      "lrc": "lyrics.lrc",
+      "lines": "main"
+    }
+  ],
+  "instruments": {}
+}

@@ -1,0 +1,30 @@
+{
+  "bpm": 120,
+  "beat_origin": 0,
+  "backing": "audio/instrumental.wav",
+  "rmvpe": "models/rmvpe.onnx",
+  "basic_pitch": "models/nmp.onnx",
+  "voices": [
+    {
+      "name": "主唱",
+      "audio": "audio/lead.wav",
+      "lrc": "lyrics.lrc",
+      "lines": "main"
+    },
+    {
+      "name": "第二声部",
+      "audio": "audio/duet.wav",
+      "lrc": "lyrics.lrc",
+      "lines": "brackets",
+      "start": 65,
+      "end": 92
+    }
+  ],
+  "instruments": {
+    "piano": "stems/piano.wav",
+    "bass": "stems/bass.wav",
+    "guitar": "stems/guitar.wav",
+    "other": "stems/other.wav",
+    "drums": "stems/drums.wav"
+  }
+}
